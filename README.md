@@ -47,7 +47,8 @@ Rather than relying on an ordinary development board, ReFormDAQ introduces a ded
 
 | Top View | Bottom View |
 |---|---|
-| <img width="1201" height="836" alt="Screenshot 2026-12-30 092020" src="https://github.com/user-attachments/assets/bf96acc1-80fc-427c-9e70-e44d69e3a085" /> | <img width="1157" height="798" alt="Screenshot 2026-12-30 092030" src="https://github.com/user-attachments/assets/4c6d376a-78fa-4d39-8dc8-e04a729a4ab2" /> |
+| <img width="1201" height="836" alt="Screenshot 2026-12-30 092020" src="https://github.com/user-attachments/assets/bf96acc1-80fc-427c-9e70-e44d69e3a085" /> | <img width="1041" height="713" alt="image" src="https://github.com/user-attachments/assets/02722057-3e1d-41f0-9d41-cde3f20967f0" />
+ |
 
 ## Hardware Schematics
 
