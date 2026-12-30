@@ -9,7 +9,7 @@
     <a href="#system-architecture">Architecture</a> ·
     <a href="#development-roadmap">Roadmap</a>
   </p>
-  <img src="images/enclosure.png" alt="ReFormDAQ open and closed enclosure concept" width="100%">
+  <img src="enclosure.png" alt="ReFormDAQ open and closed enclosure concept" width="100%">
   <p><em>Proposed enclosure and product appearance.</em></p>
 </div>
 
@@ -39,13 +39,66 @@ Rather than relying on an ordinary development board, ReFormDAQ introduces a ded
 - Three distinct hardware status indicators.
 - Proposed network dashboard, historical trends, alarms and batch traceability.
 
-## Hardware
+## PCB 3D Visualization
 
-<div align="center">
-  <img src="images/pcb.webp" alt="ReFormDAQ Rev 01 PCB design" width="85%">
-  <p><em>PCB design render — not a photograph of a manufactured PCB.</em></p>
-</div>
+| Isometric View | Side View |
+|---|---|
+| <img width="1167" height="785" alt="Screenshot 2026-12-30 094129" src="https://github.com/user-attachments/assets/99259fa6-f645-495d-bd39-2e0d65f31b5a" />| <img width="887" height="726" alt="Screenshot 2026-12-30 094148" src="https://github.com/user-attachments/assets/ba38c137-8e1d-4656-a3b3-d1c8c6658981" /> |
 
+| Top View | Bottom View |
+|---|---|
+| <img width="1201" height="836" alt="Screenshot 2026-12-30 092020" src="https://github.com/user-attachments/assets/bf96acc1-80fc-427c-9e70-e44d69e3a085" /> | <img width="1157" height="798" alt="Screenshot 2026-12-30 092030" src="https://github.com/user-attachments/assets/4c6d376a-78fa-4d39-8dc8-e04a729a4ab2" /> |
+
+## Hardware Schematics
+
+### Power Management
+<img width="1037" height="662" alt="Screenshot 2026-12-30 095501" src="https://github.com/user-attachments/assets/c940bd66-74ec-477e-a880-e5d4ba2908d1" />
+
+
+### ESP32-S3 Microcontroller
+<img width="1307" height="832" alt="Screenshot 2026-12-30 100750" src="https://github.com/user-attachments/assets/58c5ac04-173b-43b2-a7d3-cc91e0ead0cf" />
+
+
+### Temperature Acquisition
+<img width="1027" height="642" alt="Screenshot 2026-12-30 095637" src="https://github.com/user-attachments/assets/f0bb5946-cae9-425d-b6e6-7bac19d29a76" />
+
+
+### Pressure Acquisition
+<img width="885" height="642" alt="Screenshot 2026-12-30 095825" src="https://github.com/user-attachments/assets/b70ce076-b4e5-4a10-acf7-44da61009ab2" />
+
+
+### Load Cell Interface
+<img width="1102" height="630" alt="Screenshot 2026-12-30 100248" src="https://github.com/user-attachments/assets/b3820935-3e72-4018-945f-bfcc651b1225" />
+
+
+### RS485 Communication
+<img width="1212" height="593" alt="Screenshot 2026-12-30 100208" src="https://github.com/user-attachments/assets/3aef60fc-6741-4c65-bbe2-978527c60cd7" />
+
+
+### Ethernet and MicroSD
+<img width="1498" height="617" alt="Screenshot 2026-12-30 100420" src="https://github.com/user-attachments/assets/14aeefb2-7a62-4551-ba5f-824fa478ffad" />
+
+
+### USB-C and UART Debug
+<img width="1046" height="476" alt="Screenshot 2026-12-30 100546" src="https://github.com/user-attachments/assets/cb445d0b-a86a-47bd-b4de-090c21a25f49" />
+
+## Six-Layer PCB Architecture
+
+ReFormDAQ incorporates a six-layer PCB design
+for industrial sensor acquisition, power
+distribution and signal routing.
+
+| F.Cu | In1.Cu |
+|---|---|
+| <img width="1057" height="726" alt="Screenshot 2026-12-30 094442" src="https://github.com/user-attachments/assets/6dcf0ef0-f97e-4697-bc2d-56f53fddb822" />| <img width="1047" height="725" alt="Screenshot 2026-12-30 094451" src="https://github.com/user-attachments/assets/f05b7c5c-c618-4339-abad-6adc7b4d07ad" />|
+
+| In2.Cu | In3.Cu |
+|---|---|
+| <img width="1036" height="720" alt="Screenshot 2026-12-30 094506" src="https://github.com/user-attachments/assets/4ddc577d-27d9-461a-a2a2-cc31e564f822" />| <img width="1020" height="722" alt="Screenshot 2026-12-30 094517" src="https://github.com/user-attachments/assets/255c1d15-cb68-4a63-bb61-448a33e867dc" />|
+
+| In4.Cu | B.Cu |
+|---|---|
+| <img width="1047" height="727" alt="Screenshot 2026-12-30 094524" src="https://github.com/user-attachments/assets/5cdb7332-5104-4935-8088-ff5fc4be1780" />| <img width="1080" height="746" alt="Screenshot 2026-12-30 094530" src="https://github.com/user-attachments/assets/420122ef-3979-4061-9835-78a3c9aeb51d" /> |
 ### Technical specifications
 
 | Feature | Design specification |
@@ -81,7 +134,7 @@ The firmware must define actual indicator behaviour and any blink patterns.
 ### External interfaces
 
 <div align="center">
-  <img src="images/connections.png" alt="Conceptual industrial connection overview" width="100%">
+  <img src="connections.png" alt="Conceptual industrial connection overview" width="100%">
 </div>
 
 | Interface | Proposed equipment | Manufacturing purpose |
@@ -104,7 +157,7 @@ The image is a functional connection illustration, **not a pin-by-pin electrical
 ## Industrial application
 
 <div align="center">
-  <img src="images/industrial-deployment.png" alt="Conceptual ReFormDAQ installation beside a waste-to-sheet hydraulic press" width="100%">
+  <img src="industrial-deployment.png" alt="Conceptual ReFormDAQ installation beside a waste-to-sheet hydraulic press" width="100%">
   <p><em>Illustrative industrial deployment and demo dashboard.</em></p>
 </div>
 
@@ -130,19 +183,8 @@ These are intended benefits; performance improvements have not yet been measured
 
 ## System architecture
 
-```mermaid
-flowchart LR
-    TC["4 × Thermocouple"] --> DAQ["ReFormDAQ\nESP32-S3"]
-    P["2 × 4–20 mA Pressure"] --> DAQ
-    W["Load Cell"] --> DAQ
-    DAQ --> SD["MicroSD logging"]
-    DAQ <-->|"RS485 (optional)"| PLC["Existing PLC / HMI"]
-    DAQ -->|"Ethernet / Wi-Fi"| MQTT["MQTT broker"]
-    MQTT --> API["Node-RED / backend"]
-    API --> DB[("Time-series database")]
-    DB --> UI["Grafana dashboard"]
-    SAFE["Machine safety systems\nIndependent PLC / interlocks"] -.- PLC
-```
+<img width="3258" height="686" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/dc21e8a5-ee15-4d4a-bc44-f453c8782259" />
+
 
 **Suggested software stack:** ESP-IDF or PlatformIO for firmware, MQTT for telemetry, Node-RED for integration, InfluxDB or TimescaleDB for time-series storage, and Grafana for the dashboard. These are proposed choices, not a claim of a completed software implementation.
 
@@ -202,44 +244,6 @@ These controls are planned and must be implemented and tested. Machine safety in
 The enclosure concept uses a transparent cover, dark polymer base, printed branding, mounting standoffs, cable glands and DIN-rail or panel mounting.
 
 The one-sided printed navy label remains visible from the front of the closed lid; its plain backing is visible when opened. Exact mechanical dimensions, connector cutouts, thermal clearances, material suitability and cable strain relief must be verified against the final PCB and installation environment. No IP or compliance rating is claimed.
-
-## Repository layout
-
-The current presentation package contains this README and its four image assets. The following structure is recommended as the engineering files become available:
-
-```text
-ReFormDAQ/
-├── README.md
-├── images/
-│   ├── pcb.webp
-│   ├── enclosure.png
-│   ├── connections.png
-│   └── industrial-deployment.png
-├── hardware/                 # Planned: KiCad sources, BOM, Gerber files
-│   ├── kicad/
-│   ├── bom/
-│   └── gerber/
-├── firmware/                 # Planned: ESP32 application
-├── software/                 # Planned: ingestion and dashboard
-│   ├── backend/
-│   └── dashboard/
-├── mechanical/               # Planned: enclosure CAD and drawings
-├── documentation/            # Planned: datasheet, wiring and test reports
-├── tests/                    # Planned: hardware and firmware validation
-└── .github/workflows/        # Planned: CI and release checks
-```
-
-## Getting started
-
-1. Add the final KiCad project and release BOM to `hardware/`.
-2. Verify schematic/PCB consistency, ERC, DRC, footprints and protection networks.
-3. Fabricate a prototype and verify the power rails under controlled bench conditions before attaching field sensors.
-4. Confirm the released GPIO mapping and implement the device drivers.
-5. Calibrate each sensor channel using suitable reference equipment.
-6. Implement local logging, secure MQTT telemetry and the dashboard.
-7. Complete documented electrical, EMC, mechanical and environmental validation before connecting to industrial equipment.
-
-Do not energize or install an unvalidated prototype on live manufacturing equipment. Industrial power and sensor connections must be reviewed by qualified personnel.
 
 ## Development roadmap
 
